@@ -20,7 +20,7 @@ M'agrada aprendre coses noves i em vindria de gust treure una bona nota a aquest
 ⋆｡°✩ 🅟🅡🅞🅖🅡🅐🅜🅔🅢 ✩°｡⋆
 
 
-<a href="https://pyscript.com/@irislavin/morning-sky/latest?files=main.py,index.html" target="_blank" rel="noopener noreferrer">MasterMind</a>
+<a href="https://irislavin.pyscriptapps.com/morning-sky/latest/" target="_blank" rel="noopener noreferrer">1.MasterMind</a>
 
 
 
