@@ -1,0 +1,14 @@
+e=int(input('Edat: '))
+a=int(input('Alçada en cm: '))
+pc=input('Tens problemes cardíacs? (si/no): ')
+
+if pc == 'si':
+    te_problemes = True
+elif pc == 'no':
+    te_problemes = False
+
+if e >= 12 and a >= 140 and te_problemes == False:
+    print('Pots pujar!')
+
+elif e < 12 or a < 140 or te_problemes == True:
+    print('No compleixes els requisits.')

@@ -1,0 +1,7 @@
+n1=input('Número inicial: ')
+n2=input('Número final: ')
+
+print('Múltiples de 3 trobats: ')
+for i in range(int(n1), int(n2)+1):
+    if i % 3 == 0:
+        print(i)
